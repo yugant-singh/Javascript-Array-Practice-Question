@@ -1,0 +1,159 @@
+1. What is an Array in JavaScript?
+
+An array is a special type of object in JavaScript used to store ordered collections of values.
+Arrays can hold any type of data: numbers, strings, objects, functions, even other arrays (nested arrays).
+
+They maintain the order of elements.
+Each element in an array has an index, starting from 0.
+
+Example:
+=================================================================================================
+
+2. How Arrays are Different from Regular Objects?
+
+Arrays in JS are objects, but they are optimized for ordered data and have special properties and methods:
+
+let arr = [10, 20, 30];
+console.log(typeof arr); // "object"
+console.log(arr instanceof Array); // true
+
+
+Key points:
+
+Arrays have length property: arr.length → counts elements.
+
+Array indices are actually keys of the object, but are automatically managed.
+
+
+=================================================================================================
+6. Array Methods (Important ones)
+
+Arrays come with built-in methods that make life easier:
+
+Adding / Removing Elements
+
+push() → add to end
+pop() → remove from end
+unshift() → add to start
+shift() → remove from start
+=================================================================================================
+Other Useful Methods
+
+1. indexOf(value) → returns first index of value
+2. includes(value) → true/false if value exists
+3. slice(start, end) → returns new array (doesn’t modify)
+4. splice(start, deleteCount, items...) → modify array
+5. concat() → merge arrays
+6. join(separator) → make string from array
+7. reverse() → reverse array
+8. sort() → sort array
+=================================================================================================
+
+9. Iterating Arrays
+
+You can loop through arrays in different ways:
+
+a. For loop
+for(let i=0; i<arr.length; i++){
+  console.log(arr[i]);
+}
+
+b. for…of
+for(let val of arr){
+  console.log(val);
+}
+
+c. forEach (callback function)
+arr.forEach(function(val, idx){
+  console.log(idx, val);
+});
+
+================================================================================================
+1. What is Spread Operator?
+
+The spread operator (...) allows you to “spread” the elements of an array (or any iterable) into another array, function arguments, or object.
+
+Think of it as unpacking the array.
+------------------------------------------------------------------------------------------------
+1. slice()
+
+Purpose: Array ke ek portion ko copy karke naya array banata hai.
+
+Mutates array? ❌ No (original array ko change nahi karta)
+Syntax:
+arr.slice(start, end)
+
+start → starting index (included)
+end → ending index (excluded)
+Agar end na diya → array ke end tak le leta hai
+
+-------------------------------------------------------------------------------------------------
+2. splice()
+
+Purpose: Array ke elements ko remove, replace ya add karta hai.
+
+Mutates array? ✅ Yes (original array change hota hai)
+
+Syntax:
+arr.splice(start, deleteCount, item1, item2, ...)
+start → starting index
+deleteCount → kitne elements remove karne hain
+item1, item2... → optional, insert karne ke liye
+
+=================================================================================================
+Key Idea: splice changes original array, slice doesn’t.
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+=================================================================================================
+
+Quick Comparison Table
+Feature 	slice()	 splice()
+---------------------------------------------------------
+Original array Not changed Changed
+Returns	  New array   (copied portion)	Removed elements
+Purpose 	Extract part of array	Remove/add/replace elements
+Syntax	slice(start, end)	splice(start, deleteCount, items...)
+
+💡 Trick to remember:
+
+slice → slice of cake → copy, no damage
+
+splice → spice things up → change original
+
+=================================================================================================
+🔹 map()
+
+👉 Definition: Har element par ek function apply karta hai aur ek naya array return karta hai. Original array change nahi hota.
+
+Example -
+let arr = [12, 13, 14, 15];
+let squ = arr.map(function (num) {
+    return num * num;
+})
+
+console.log(arr);
+console.log(squ);
+=================================================================================================
+🔹 filter()
+
+👉 Definition: Har element par condition lagata hai, aur jo condition true hoti hai unhi elements ka naya array return karta hai.
+
+let numbers = [10, 25, 30, 45, 50];
+
+// Sirf even numbers filter karo
+let evens = numbers.filter(num => num % 2 === 0);
+
+console.log(evens);   // [10, 30, 50]
+console.log(numbers); // [10, 25, 30, 45, 50] (original same hai)
+
+
+✔ Use kab karte hai: Jab array ke andar se kuch specific elements ko select karna ho.
+
+Example -
+let arr = [12, 13, 14, 15];
+let evenNum = arr.filter(function (num) {
+    return num % 2 === 0
+})
+console.log(arr);
+console.log(evenNum);
+
+==============================================================================================

@@ -1,0 +1,337 @@
+ 1️⃣ Array Destructuring (Level-wise)
+============================================================
+  ✅1️⃣ Easy:
+
+const colors = ["red", "green", "blue"];
+// Pehle 2 colors ko destructure karke variables me store karo.
+------------------------------------------------------------
+  ✅2️⃣ Easy-Med:
+
+const nums = [10, 20, 30, 40];
+// Pehle aur last element destructure karke variables me lo.
+
+✅3️⃣ Medium:
+
+const user = ["Yugant", 21, "Developer", "Delhi"];
+// name aur city ko destructure karo (rest ko ignore karo).
+
+✅4️⃣ Medium-Hard:
+
+const arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+// Sirf 3rd aur 8th index ke element destructure karo.
+
+✅5️⃣ Hard:
+
+const nested = [1, [2, 3], [4, [5, 6]]];
+// Nested destructuring se 6 tak pahuchkar variable me lo.
+====================================================✅ 2️⃣ forEach()
+
+✅1️⃣ Easy:
+
+const arr = [1, 2, 3];
+// Har element ko console me print karo using forEach()
+
+
+✅2️⃣ Medium:
+
+const names = ["Yugant", "Tanu", "Ravi"];
+// Har name ke sath "Hello" print karo (Hello Yugant ...)
+
+
+✅3️⃣ Medium:
+
+const numbers = [2, 4, 6, 8];
+// Har number ka square print karo.
+
+
+✅4️⃣ Hard:
+
+const arr = [1, 2, 3, 4];
+// Total sum nikalne ka logic likho without reduce(), only using forEach()
+
+
+✅5️⃣ Challenging:
+
+const users = [
+  { name: "A", age: 18 },
+  { name: "B", age: 22 },
+  { name: "C", age: 25 }
+];
+// forEach() use karke sabka average age nikalna hai.
+
+============================================================
+✅  3️⃣ filter()
+
+✅1️⃣ Easy:
+
+const arr = [10, 20, 5, 8, 30];
+// Sirf 10 se bade numbers filter karo.
+
+
+✅2️⃣ Medium:
+
+const names = ["apple", "kiwi", "banana", "mango"];
+// Sirf 5 ya usse zyada letters wale fruits filter karo.
+
+
+✅3️⃣ Medium:
+
+const users = [
+  { name: "Yugant", active: true },
+  { name: "Tanu", active: false },
+  { name: "Ravi", active: true }
+];
+// Sirf active users filter karo.
+
+
+✅4️⃣ Hard:
+
+const arr = [10, 22, 33, 47, 58, 69];
+// Sirf prime numbers filter karo.
+
+
+✅5️⃣ Challenging:
+
+const data = [
+  { name: "A", marks: 80 },
+  { name: "B", marks: 55 },
+  { name: "C", marks: 92 }
+];
+// 70+ marks wale students filter karke unke names return karo.
+===================================================
+
+✅4️⃣ map()
+
+✅1️⃣ Easy:
+
+const arr = [1, 2, 3];
+// Har element ka double naya array banao.
+
+
+✅2️⃣ Medium:
+
+const names = ["yugant", "tanu", "ravi"];
+// Har name ka first letter uppercase karo.
+
+
+✅3️⃣ Medium-Hard:
+
+const arr = [10, 20, 30];
+// Har element me "Rs" jod kar string banao -> ["10 Rs", "20 Rs", ...]
+
+
+✅4️⃣ Hard:
+
+const products = [
+  { name: "Phone", price: 10000 },
+  { name: "Laptop", price: 50000 }
+];
+// Har product ka GST (18%) add karke naya array banao.
+
+
+✅5️⃣ Challenging:
+
+const students = [
+  { name: "A", marks: 80 },
+  { name: "B", marks: 60 }
+];
+// Map se result banao -> ["A: Pass", "B: Fail"] (passing = 70)
+============================================================
+✅ 5️⃣ some()
+
+✅1️⃣ Easy:
+
+const arr = [1, 2, 3, 4];
+// Check karo kya koi element > 3 hai?
+
+
+✅2️⃣ Medium:
+
+const users = [
+  { name: "A", online: false },
+  { name: "B", online: true }
+];
+// Kya koi user online hai?
+
+
+✅3️⃣ Medium-Hard:
+
+const arr = [10, 20, 30, 40];
+// Kya koi number 25 se bada hai?
+
+
+✅4️⃣ Hard:
+
+const products = [
+  { name: "Phone", price: 15000 },
+  { name: "Laptop", price: 50000 }
+];
+// Kya koi product 40k se mehenga hai?
+
+
+✅5️⃣ Challenging:
+
+const names = ["yugant", "rahul", "tanu"];
+// Check karo kya koi name "r" se start hota hai?
+============================================================
+✅ 6️⃣ reduce()
+
+✅1️⃣ Easy:
+
+const arr = [1, 2, 3, 4];
+// Total sum nikalna hai.
+
+
+✅2️⃣ Medium:
+
+const arr = [5, 10, 15];
+// Average nikalna hai.
+
+
+✅3️⃣ Medium:
+
+const strArr = ["Y", "U", "G", "A", "N", "T"];
+// reduce() se string join karke "YUGANT" banana hai.
+
+
+✅4️⃣ Hard:
+
+const arr = [1, 2, 3, 4];
+// reduce() se product (multiply sab numbers) nikalna hai.
+
+
+✅5️⃣ Challenging:
+
+const users = [
+  { name: "A", salary: 10000 },
+  { name: "B", salary: 20000 },
+  { name: "C", salary: 30000 }
+];
+// Total salary nikalni hai using reduce().
+============================================================
+✅7️⃣ spread operator
+
+✅1️⃣ Easy:
+
+const arr1 = [1, 2];
+const arr2 = [3, 4];
+// Dono array ko merge karo.
+
+
+✅2️⃣ Medium:
+
+const user = { name: "Yugant" };
+// Spread se new object banao jisme city: "Delhi" bhi ho.
+
+
+✅3️⃣ Medium:
+
+const arr = [1, 2, 3];
+// Spread se new array banao jisme first me 0 aur last me 4 ho.
+
+
+✅4️⃣ Hard:
+
+const obj1 = { a: 1, b: 2 };
+const obj2 = { b: 3, c: 4 };
+// Spread se merge karo (check b ke overwrite hone pe kya hota hai)
+
+
+5️⃣ Challenging:
+
+const nested = [[1, 2], [3, 4]];
+// Spread se flatten karna hai -> [1, 2, 3, 4]
+============================================================
+🧩 8️⃣ slice()
+
+1️⃣ Easy:
+
+const arr = [10, 20, 30, 40, 50];
+// Middle ke 3 elements ka slice lo.
+
+
+2️⃣ Medium:
+
+const arr = [1, 2, 3, 4, 5, 6];
+// Last 2 elements nikalne hain.
+
+
+3️⃣ Medium:
+
+const arr = [1, 2, 3, 4, 5, 6];
+// 2nd se 5th index tak ka slice lo.
+
+
+4️⃣ Hard:
+
+const arr = ["Y", "U", "G", "A", "N", "T"];
+// Slice se "GAN" nikalna hai.
+
+
+5️⃣ Challenging:
+
+const arr = [1, 2, 3, 4, 5, 6];
+// slice() use karke array reverse karne ka logic likho (without reverse()).
+============================================================
+🧩 9️⃣ reverse()
+
+1️⃣ Easy:
+
+const arr = [1, 2, 3];
+// reverse() karo aur output print karo.
+
+
+2️⃣ Medium:
+
+const arr = ["a", "b", "c", "d"];
+// reverse() use karke original array check karo (mutates or not?)
+
+
+3️⃣ Medium-Hard:
+
+const str = "Yugant";
+// String ko array me convert karke reverse karke dobara join karo.
+
+
+4️⃣ Hard:
+
+const nums = [10, 20, 30, 40, 50];
+// slice() ke sath reverse() use karke original ko safe rakho.
+
+
+5️⃣ Challenging:
+
+const arr = ["apple", "banana", "cherry", "mango"];
+// Reverse karke har element ka pehla letter capital karo.
+============================================================
+🧩 🔟 sort() + join()
+
+1️⃣ Easy:
+
+const arr = [3, 1, 2];
+// sort() use karke ascending order me arrange karo.
+
+
+2️⃣ Medium:
+
+const arr = ["banana", "apple", "cherry"];
+// Alphabetical order me sort karo aur join() use karke ek string banao.
+
+
+3️⃣ Medium:
+
+const arr = [50, 2, 9, 1];
+// Numerically sort karo (compare function use karke)
+
+
+4️⃣ Hard:
+
+const arr = ["Yugant", "Rahul", "Tanu"];
+// sort() use karke longest name last me lana hai.
+
+
+5️⃣ Challenging:
+
+const words = ["hello", "world", "javascript", "rocks"];
+// Length ke basis pe sort karo aur join() karke ek sentence banao.
+============================================================
