@@ -441,3 +441,53 @@ const arr = [1, 2, 3];
 // // Spread se flatten karna hai -> [1, 2, 3, 4]
 
 
+//--------------------------------------------------
+// 🧩 8️⃣ slice()
+
+
+// 1️⃣ Easy:
+
+// const numbers = [10, 20, 30, 40, 50];
+// // Middle ke 3 elements ka slice lo.
+// let newArry = numbers.slice(1,4);
+
+// console.log(newArry)
+//--------------------------------------------------
+
+
+// 2️⃣ Medium:
+
+// const numbers = [1, 2, 3, 4, 5, 6];
+// // Last 2 elements nikalne hain.
+// let newArry = numbers.slice(4);
+// console.log(newArry)
+//--------------------------------------------------
+
+
+// 3️⃣ Medium:
+
+// const numbers = [1, 2, 3, 4, 5, 6];
+// // 2nd se 5th index tak ka slice lo.
+
+// let newArry = numbers.slice(1);
+// console.log(newArry);
+//--------------------------------------------------
+
+// 4️⃣ Hard:
+
+// const strings = ["Y", "U", "G", "A", "N", "T"];
+// // Slice se "GAN" nikalna hai.
+
+// let newStrings = strings.slice(2,5);
+// let ans  = newStrings.reduce(function(acc , val){
+//     return acc+val;
+// },"")
+// console.log(ans)
+
+//--------------------------------------------------
+
+
+// 5️⃣ Challenging:
+
+const nums = [1, 2, 3, 4, 5, 6];
+// slice() use karke array reverse karne ka logic likho (without reverse()).
